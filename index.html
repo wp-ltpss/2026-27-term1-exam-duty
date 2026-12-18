@@ -1,0 +1,1845 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026–27 Term 1 Exam Invigilation Schedule</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-subtle: #f8fafc;
+      --border: #dde3ec;
+      --border-strong: #cbd5e1;
+      --ink: #162032;
+      --muted: #526075;
+      --brand: #1b365d;
+      --brand-hover: #132847;
+      --brand-ink: #ffffff;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --accent-border: #99d5cb;
+      --sen-bg: #eef2ff;
+      --sen-ink: #3730a3;
+      --patrol-bg: #fef3c7;
+      --patrol-ink: #92400e;
+      --reg-bg: #e0f2fe;
+      --reg-ink: #075985;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --radius: 12px;
+      --radius-sm: 8px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.07), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.16);
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--ink);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--brand);
+      color: var(--brand-ink);
+      padding: 16px 0;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .header-title {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+    }
+
+    .header-subtitle {
+      margin: 2px 0 0;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .btn {
+      font: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 10px 18px;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background: var(--brand);
+      color: var(--brand-ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-hover);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-subtle);
+      border-color: #94a3b8;
+    }
+
+    .btn-header {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 14px;
+      padding: 8px 14px;
+      min-height: 40px;
+    }
+
+    .btn-header:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Main layout */
+    main {
+      padding: 20px 0 48px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    /* Search box */
+    .search-card {
+      padding: 18px 20px;
+    }
+
+    .search-label {
+      display: block;
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      flex: 1 1 240px;
+    }
+
+    .search-input {
+      width: 100%;
+      font: inherit;
+      font-size: 17px;
+      padding: 10px 14px;
+      min-height: 48px;
+      border: 2px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--ink);
+      text-transform: uppercase;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input::placeholder {
+      text-transform: none;
+      color: #7b8798;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(27, 54, 93, 0.15);
+    }
+
+    .suggestions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .suggestion-btn {
+      font: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 6px 14px;
+      min-height: 38px;
+      border-radius: 999px;
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent);
+      cursor: pointer;
+    }
+
+    .suggestion-btn:hover {
+      background: #ccebe5;
+    }
+
+    /* Day Selector */
+    .day-nav-heading {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .day-tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 8px;
+    }
+
+    .day-tab {
+      font: inherit;
+      padding: 10px 8px;
+      min-height: 54px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.25;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .day-tab:hover {
+      background: var(--surface-subtle);
+      border-color: var(--brand);
+    }
+
+    .day-tab.active {
+      background: var(--brand);
+      color: var(--brand-ink);
+      border-color: var(--brand);
+      box-shadow: 0 2px 6px rgba(27, 54, 93, 0.25);
+    }
+
+    .day-tab:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 2px;
+    }
+
+    .day-tab-date {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .day-tab-dow {
+      font-size: 13px;
+      opacity: 0.85;
+    }
+
+    /* Section Headings */
+    .view-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .view-title {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .section-block {
+      margin-top: 24px;
+    }
+
+    .section-block:first-of-type {
+      margin-top: 0;
+    }
+
+    .section-title {
+      margin: 0 0 12px;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--brand);
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    /* Schedule Table (Desktop) */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      font-size: 15px;
+    }
+
+    th {
+      text-align: left;
+      padding: 12px 14px;
+      background: var(--surface-subtle);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: #f8fafc;
+    }
+
+    .col-time {
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+    }
+
+    .col-room {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .col-subject {
+      font-weight: 600;
+    }
+
+    /* Invigilator chips */
+    .invig-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .invig-chip {
+      font: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 5px 12px;
+      min-height: 34px;
+      border-radius: 6px;
+      border: 1px solid #bfdbfe;
+      background: #eff6ff;
+      color: #1e40af;
+      cursor: pointer;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .invig-chip:hover {
+      background: #dbeafe;
+      border-color: #93c5fd;
+    }
+
+    .invig-chip:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 2px;
+    }
+
+    /* Type tags */
+    .type-tag {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .type-reg {
+      background: var(--reg-bg);
+      color: var(--reg-ink);
+    }
+
+    .type-sen {
+      background: var(--sen-bg);
+      color: var(--sen-ink);
+    }
+
+    .type-patrol {
+      background: var(--patrol-bg);
+      color: var(--patrol-ink);
+    }
+
+    /* Mobile Cards (hidden on desktop, shown on small screens) */
+    .mobile-cards {
+      display: none;
+    }
+
+    .duty-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      margin-bottom: 10px;
+      background: var(--surface);
+    }
+
+    .duty-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .duty-card-time {
+      font-size: 15px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--brand);
+    }
+
+    .duty-card-main {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .duty-card-meta {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .duty-card-meta strong {
+      color: var(--ink);
+    }
+
+    /* Empty / Status States */
+    .empty-state {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--muted);
+    }
+
+    .empty-state h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    .empty-state p {
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .status-banner {
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .status-error {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fecaca;
+    }
+
+    .status-info {
+      background: var(--accent-soft);
+      color: #115e59;
+      border: 1px solid var(--accent-border);
+    }
+
+    /* Modal for Google Sheet Connection */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      max-width: 560px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 24px;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .modal-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      width: 36px;
+      height: 36px;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--muted);
+    }
+
+    .modal-close:hover {
+      background: var(--surface-subtle);
+      color: var(--ink);
+    }
+
+    .modal-input {
+      width: 100%;
+      font: inherit;
+      font-size: 14px;
+      padding: 10px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      margin: 6px 0 12px;
+    }
+
+    .modal-input:focus {
+      outline: none;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(27, 54, 93, 0.15);
+    }
+
+    .modal-steps {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .modal-steps ol {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+
+    .modal-steps li {
+      margin-bottom: 4px;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 679px) {
+      .header-title {
+        font-size: 19px;
+      }
+
+      .card {
+        padding: 16px;
+      }
+
+      .table-wrap {
+        display: none;
+      }
+
+      .mobile-cards {
+        display: block;
+      }
+
+      .day-tabs {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .search-row .btn {
+        flex: 1 1 auto;
+      }
+    }
+  </style>
+<style data-link-removed-style>a[data-link-removed],a[href*="zPythonSafez"]:not([onclick]){pointer-events:none!important;cursor:default!important;opacity:.6}</style></head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1 class="header-title">2026–27 Term 1 Exam Invigilation</h1>
+        <p class="header-subtitle">Daily Exam Schedule &amp; Teacher Duty Lookup</p>
+      </div>
+      <button type="button" id="openSheetModalBtn" class="btn btn-header">
+        Google Sheet Sync
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="syncBanner" class="status-banner hidden" role="status"></div>
+
+    <!-- Teacher Initials Lookup -->
+    <section class="card search-card" aria-label="Search by teacher initials">
+      <label for="teacherSearchInput" class="search-label">Find My Invigilation Duties</label>
+      <div class="search-row">
+        <div class="search-input-wrap">
+          <input
+            type="text"
+            id="teacherSearchInput"
+            class="search-input"
+            placeholder="Type your initials (e.g. KT, TY, JH)"
+            maxlength="6"
+            autocomplete="off"
+            aria-label="Teacher initials"
+          >
+        </div>
+        <button type="button" id="searchBtn" class="btn btn-primary">View My Duties</button>
+        <button type="button" id="clearSearchBtn" class="btn btn-secondary hidden">Back to Daily View</button>
+      </div>
+      <div id="initialsSuggestions" class="suggestions hidden" aria-label="Matching teacher initials"></div>
+    </section>
+
+    <!-- Daily Schedule View -->
+    <section id="dailyView">
+      <div class="card">
+        <p class="day-nav-heading">Select Exam Day</p>
+        <div id="dayTabs" class="day-tabs" role="tablist" aria-label="Exam days"></div>
+      </div>
+
+      <div class="card">
+        <div class="view-header">
+          <h2 id="selectedDayTitle" class="view-title">Schedule</h2>
+        </div>
+        <div id="dailyScheduleContent"></div>
+      </div>
+    </section>
+
+    <!-- Teacher Personal Duty List View -->
+    <section id="teacherView" class="card hidden" aria-live="polite">
+      <div class="view-header">
+        <h2 id="teacherViewTitle" class="view-title">Duty List</h2>
+        <button type="button" id="backToDailyBtn" class="btn btn-secondary">&larr; Back to Daily Schedule</button>
+      </div>
+      <div id="teacherDutyContent"></div>
+    </section>
+  </main>
+
+  <!-- Google Sheet Connection Modal -->
+  <div id="sheetModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="sheetModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="sheetModalTitle" class="modal-title">Connect Google Sheet Master Sheet</h2>
+        <button type="button" id="closeSheetModalBtn" class="modal-close" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-steps">
+        <strong>How to connect your Google Sheet (for GitHub Pages):</strong>
+        <ol>
+          <li>Open your Master Sheet in Google Sheets (columns: <code>Date</code>, <code>Form</code>, <code>Subject</code>, <code>Venue</code>, <code>Time</code>, <code>Invigilator</code>).</li>
+          <li>Click <strong>File &rarr; Share &rarr; Publish to web</strong>.</li>
+          <li>Select the Master Sheet tab, choose <strong>Comma-separated values (.csv)</strong>, click <strong>Publish</strong>, and paste the link below.</li>
+        </ol>
+      </div>
+      <label for="sheetUrlInput" style="font-weight:600; font-size:14px;">Published Google Sheet CSV URL</label>
+      <input
+        type="url"
+        id="sheetUrlInput"
+        class="modal-input"
+        placeholder="Paste your Google Sheet link or published CSV URL"
+      >
+      <p id="sheetModalMsg" style="font-size:14px; margin:0 0 14px; color:var(--muted);"></p>
+      <div class="modal-actions">
+        <button type="button" id="resetBuiltinBtn" class="btn btn-secondary">Use Built-in Schedule</button>
+        <button type="button" id="loadSheetBtn" class="btn btn-primary">Load from Google Sheet</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // CONFIGURATION FOR GITHUB PAGES HOSTING
+    // Connected to your Term 1 Master Sheet (gid=277433262).
+    // Make sure the Google Sheet is shared as "Anyone with the link can view"
+    // or published to the web as CSV so GitHub Pages can fetch live updates.
+    // =========================================================================
+    const GOOGLE_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/10Xh7V2PTlfS1UsKwyKcbzaqaLXditv5gzPu05JnpBxc/gviz/tq?tqx=out:csv&gid=277433262";
+
+    // Built-in finalized 481-row 2026-27 Term 1 Master Invigilation Sheet
+    const BUILTIN_CSV = `Date,Form,Subject,Venue,Time,Invigilator
+05/01,4,CHI 1 / NCC 1,Hall,08:15 - 09:45,TY
+05/01,4,CHI 1 / NCC 1,Hall,08:15 - 09:45,WP
+05/01,4,CHI 1 / NCC 1,Hall,08:15 - 09:45,LL
+05/01,4,CHI 1 / NCC 1,Hall,08:15 - 09:45,WS
+05/01,4,CHI 1 / NCC 1,Hall,08:15 - 09:45,LK
+05/01,4,CHI 2 / NCC 2,Hall,10:15 - 12:30,JP
+05/01,4,CHI 2 / NCC 2,Hall,10:15 - 12:30,WP
+05/01,4,CHI 2 / NCC 2,Hall,10:15 - 12:30,NC
+05/01,4,CHI 2 / NCC 2,Hall,10:15 - 12:30,HC
+05/01,4,CHI 2 / NCC 2,Hall,10:15 - 12:30,YH
+05/01,5,BAC,604,08:15 - 10:15,JC
+05/01,5,THS 1,605,08:15 - 09:45,KP
+05/01,5,PHY,606,08:15 - 10:45,TN
+05/01,5,ELT 1,607,08:15 - 11:15,TK
+05/01,5,THS 2,605,10:15 - 10:55,PC
+05/01,5,ELT 2,607,11:45 - 13:45,TK
+05/01,SEN STT,SEN STT,234,08:15-10:15,MC
+05/01,SEN STT,SEN STT,234,10:15-11:38,TS
+05/01,SEN S4,SEN S4,507,08:15-10:15,CY
+05/01,SEN S4,SEN S4,507,10:15-12:15,GH
+05/01,SEN S4,SEN S4,507,12:15-13:52,IL
+05/01,SEN S5,SEN S5,506,08:15-10:15,ML
+05/01,SEN S5,SEN S5,506,10:15-11:38,HS
+05/01,Patrol,Patrol,G/F,09:10-09:25,IL
+05/01,Patrol,Patrol,G/F,11:05-11:20,KT
+06/01,4,HST,503,08:15 - 09:45,NW
+06/01,4,BAC,504,08:15 - 09:45,WL
+06/01,4,THS,505,08:15 - 09:45,WY
+06/01,4,PHY,506,08:15 - 09:45,YF
+06/01,5,ENG 1,Hall,08:15 - 09:45,LU
+06/01,5,ENG 1,Hall,08:15 - 09:45,LS
+06/01,5,ENG 1,Hall,08:15 - 09:45,TK
+06/01,5,ENG 1,Hall,08:15 - 09:45,WP
+06/01,5,ENG 2,Hall,10:15 - 12:15,LU
+06/01,5,ENG 2,Hall,10:15 - 12:15,LS
+06/01,5,ENG 2,Hall,10:15 - 12:15,TK
+06/01,5,ENG 2,Hall,10:15 - 12:15,WP
+06/01,5,ENG 4,502,13:15 - 16:15,HA
+06/01,5,ENG 4,503,13:15 - 16:15,NC
+06/01,5,ENG 4,504,13:15 - 16:15,MH
+06/01,5,ENG 4,505,13:15 - 16:15,SO
+06/01,5,ENG 4,506,13:15 - 16:15,LU
+06/01,5,ENG 4,507,13:15 - 16:15,LH
+06/01,5,ENG 4 Prep room,607,13:15 - 16:15,CC
+06/01,5,ENG 4 Prep room,607,13:15 - 16:15,YH
+06/01,SEN STT,SEN STT,234,08:15-10:18,IL
+06/01,SEN S4,SEN S4,607,08:15-10:18,TY
+06/01,SEN S5,SEN S5,606,08:15-10:15,CN
+06/01,SEN S5,SEN S5,606,10:15-12:15,JO
+06/01,SEN S5,SEN S5,606,12:15-13:33,KC
+06/01,Patrol,Patrol,G/F,09:10-09:25,TS
+06/01,Patrol,Patrol,G/F,11:05-11:20,EA
+07/01,1,ENG 1,102,08:15 - 09:30,YF
+07/01,1,ENG 1,103,08:15 - 09:30,HT
+07/01,1,ENG 1,103A,08:15 - 09:30,RL
+07/01,1,ENG 1,104,08:15 - 09:30,RT
+07/01,1,ENG 1,105,08:15 - 09:30,RW
+07/01,1,ENG 3,102,10:00 - 10:30,TN
+07/01,1,ENG 3,103,10:00 - 10:30,NW
+07/01,1,ENG 3,103A,10:00 - 10:30,WS
+07/01,1,ENG 3,104,10:00 - 10:30,FT
+07/01,1,ENG 3,105,10:00 - 10:30,RW
+07/01,2,CHI 1 / NCC 1,202,08:15 - 09:30,WM
+07/01,2,CHI 1 / NCC 1,202A,08:15 - 09:30,ZC
+07/01,2,CHI 1 / NCC 1,203,08:15 - 09:30,PH
+07/01,2,CHI 1 / NCC 1,204,08:15 - 09:30,MK
+07/01,2,CHI 1 / NCC 1,205,08:15 - 09:30,SZ
+07/01,2,CHI 2 / NCC 2,202,10:00 - 11:15,WM
+07/01,2,CHI 2 / NCC 2,202A,10:00 - 11:15,ZC
+07/01,2,CHI 2 / NCC 2,203,10:00 - 11:15,PH
+07/01,2,CHI 2 / NCC 2,204,10:00 - 11:15,MK
+07/01,2,CHI 2 / NCC 2,205,10:00 - 11:15,SZ
+07/01,3,CHI 1 / NCC 1,403,08:15 - 09:30,KF
+07/01,3,CHI 1 / NCC 1,404,08:15 - 09:30,MM
+07/01,3,CHI 1 / NCC 1,405,08:15 - 09:30,AD
+07/01,3,CHI 1 / NCC 1,406,08:15 - 09:30,AW
+07/01,3,CHI 1 / NCC 1,407,08:15 - 09:30,JO
+07/01,3,CHI 2 / NCC 2,403,10:00 - 11:15,KF
+07/01,3,CHI 2 / NCC 2,404,10:00 - 11:15,MM
+07/01,3,CHI 2 / NCC 2,405,10:00 - 11:15,AD
+07/01,3,CHI 2 / NCC 2,406,10:00 - 11:15,AW
+07/01,3,CHI 2 / NCC 2,407,10:00 - 11:15,JO
+07/01,4,ENG 1,Hall,08:15 - 09:45,LU
+07/01,4,ENG 1,Hall,08:15 - 09:45,PC
+07/01,4,ENG 1,Hall,08:15 - 09:45,AL
+07/01,4,ENG 1,Hall,08:15 - 09:45,SH
+07/01,4,ENG 1,Hall,08:15 - 09:45,WC
+07/01,4,ENG 2,Hall,10:15 - 11:30,LU
+07/01,4,ENG 2,Hall,10:15 - 11:30,PC
+07/01,4,ENG 2,Hall,10:15 - 11:30,AL
+07/01,4,ENG 2,Hall,10:15 - 11:30,SH
+07/01,4,ENG 2,Hall,10:15 - 11:30,WC
+07/01,5,VSA,531,08:15 - 12:37,MC
+07/01,5,CLT 1,604,08:15 - 10:15,JL
+07/01,5,GEO,605,08:15 - 10:30,PM
+07/01,5,MM2,606,08:15 - 10:15,PS
+07/01,5,SPN 1,607,08:15 - 09:55,OG
+07/01,5,SPN 2,607,10:25 - 11:15,OG
+07/01,5,CLT 2,604,10:45 - 12:45,JL
+07/01,SEN STT,SEN STT,507,08:15-10:15,HH
+07/01,SEN STT,SEN STT,507,10:15-12:15,TL
+07/01,SEN STT,SEN STT,507,12:15-12:57,PC
+07/01,SEN S1,SEN S1,132,08:15-09:49,TL
+07/01,SEN S1,SEN S1,132,10:00-10:49,HS
+07/01,SEN S2,SEN S2,302,08:15-09:49,BC
+07/01,SEN S2,SEN S2,302,10:00-11:53,GH
+07/01,SEN S3,SEN S3,412,08:15-09:49,CN
+07/01,SEN S3,SEN S3,412,10:00-11:53,CS
+07/01,SEN S4,SEN S4,433,08:15-10:15,CY
+07/01,SEN S4,SEN S4,433,10:15-12:32,HT
+07/01,SEN S5,SEN S5,234,08:15-10:15,IR
+07/01,SEN S5,SEN S5,234,10:15-12:15,LY
+07/01,SEN S5,SEN S5,234,12:15-14:15,EA
+07/01,Patrol,Patrol,G/F,09:45-10:15,KH
+07/01,Patrol,Patrol,1/F,09:30-10:00,RC
+07/01,Patrol,Patrol,1/F,10:30-10:45,RC
+07/01,Patrol,Patrol,2/F,09:30-10:00,KT
+07/01,Patrol,Patrol,2/F,11:15-11:30,RC
+07/01,Patrol,Patrol,4/F,09:30-10:00,IL
+07/01,Patrol,Patrol,4/F,11:15-11:30,KT
+08/01,1,CHI 1 / NCC 1,102,08:15 - 09:30,CH
+08/01,1,CHI 1 / NCC 1,103,08:15 - 09:30,PS
+08/01,1,CHI 1 / NCC 1,103A,08:15 - 09:30,RL
+08/01,1,CHI 1 / NCC 1,104,08:15 - 09:30,RT
+08/01,1,CHI 1 / NCC 1,105,08:15 - 09:30,RW
+08/01,1,CHI 2 / NCC 2,102,10:00 - 11:15,JO
+08/01,1,CHI 2 / NCC 2,103,10:00 - 11:15,PS
+08/01,1,CHI 2 / NCC 2,103A,10:00 - 11:15,RL
+08/01,1,CHI 2 / NCC 2,104,10:00 - 11:15,RT
+08/01,1,CHI 2 / NCC 2,105,10:00 - 11:15,RW
+08/01,2,ENG 1,202,08:15 - 09:00,BF
+08/01,2,ENG 1,202A,08:15 - 09:00,HA
+08/01,2,ENG 1,203,08:15 - 09:00,LL
+08/01,2,ENG 1,204,08:15 - 09:00,MA
+08/01,2,ENG 1,205,08:15 - 09:00,NW
+08/01,2,ENG 3,202,09:30 - 10:10,PC
+08/01,2,ENG 3,202A,09:30 - 10:10,LL
+08/01,2,ENG 3,203,09:30 - 10:10,MA
+08/01,2,ENG 3,204,09:30 - 10:10,NW
+08/01,2,ENG 3,205,09:30 - 10:10,YF
+08/01,3,ENG 1,403,08:15 - 09:15,PM
+08/01,3,ENG 1,404,08:15 - 09:15,SO
+08/01,3,ENG 1,405,08:15 - 09:15,KP
+08/01,3,ENG 1,406,08:15 - 09:15,GH
+08/01,3,ENG 1,407,08:15 - 09:15,OG
+08/01,3,ENG 2,403,09:45 - 11:00,PM
+08/01,3,ENG 2,404,09:45 - 11:00,LS
+08/01,3,ENG 2,405,09:45 - 11:00,KP
+08/01,3,ENG 2,406,09:45 - 11:00,GH
+08/01,3,ENG 2,407,09:45 - 11:00,OG
+08/01,4,ICT,503,08:15 - 09:45,AW
+08/01,4,CHT,504,08:15 - 10:30,ML
+08/01,4,ECO 1,505,08:15 - 08:45,EA
+08/01,4,ELT 1,506,08:15 - 09:30,HS
+08/01,4,ECO 2,505,09:15 - 10:45,NT
+08/01,4,ELT 2,506,10:00 - 11:00,HS
+08/01,5,CHI 1 / NCC 1,Hall,08:15 - 09:45,JP
+08/01,5,CHI 1 / NCC 1,Hall,08:15 - 09:45,TN
+08/01,5,CHI 1 / NCC 1,Hall,08:15 - 09:45,WL
+08/01,5,CHI 1 / NCC 1,Hall,08:15 - 09:45,WY
+08/01,5,CHI 2 / NCC 2,Hall,10:15 - 12:30,TN
+08/01,5,CHI 2 / NCC 2,Hall,10:15 - 12:30,WL
+08/01,5,CHI 2 / NCC 2,Hall,10:15 - 12:30,WY
+08/01,5,CHI 2 / NCC 2,Hall,10:15 - 12:30,MM
+08/01,SEN STT,SEN STT,531,08:15-10:15,HH
+08/01,SEN STT,SEN STT,531,10:15-11:44,JH
+08/01,SEN S1,SEN S1,132,08:15-09:49,KC
+08/01,SEN S1,SEN S1,132,10:00-11:53,TL
+08/01,SEN S2,SEN S2,302,08:15-09:12,TS
+08/01,SEN S2,SEN S2,302,09:30-10:22,WS
+08/01,SEN S3,SEN S3,412,08:15-09:30,KH
+08/01,SEN S3,SEN S3,412,09:45-11:34,AD
+08/01,SEN S4,SEN S4,433,08:15-10:15,AL
+08/01,SEN S4,SEN S4,433,10:15-11:44,AW
+08/01,SEN S5,SEN S5,234,08:15-10:15,JL
+08/01,SEN S5,SEN S5,234,10:15-12:15,KF
+08/01,SEN S5,SEN S5,234,12:15-13:52,KC
+08/01,Patrol,Patrol,G/F,09:45-10:15,RC
+08/01,Patrol,Patrol,1/F,09:30-10:00,KT
+08/01,Patrol,Patrol,1/F,11:15-11:30,TS
+08/01,Patrol,Patrol,2/F,09:00-09:30,KT
+08/01,Patrol,Patrol,2/F,10:10-10:25,KH
+08/01,Patrol,Patrol,4/F,09:15-09:45,RC
+08/01,Patrol,Patrol,4/F,11:00-11:15,TS
+11/01,1,ISC,102,08:15 - 09:15,MM
+11/01,1,ISC,103,08:15 - 09:15,PC
+11/01,1,ISC,103A,08:15 - 09:15,GH
+11/01,1,ISC,104,08:15 - 09:15,PW
+11/01,1,ISC,105,08:15 - 09:15,CS
+11/01,1,SPN,102,09:45 - 10:25,OG
+11/01,1,SPN,103,09:45 - 10:25,EA
+11/01,1,SPN,103A,09:45 - 10:25,FT
+11/01,1,SPN,104,09:45 - 10:25,KH
+11/01,1,SPN,105,09:45 - 10:25,BC
+11/01,2,MTH 1,202,08:15 - 09:45,KF
+11/01,2,MTH 1,202A,08:15 - 09:45,NT
+11/01,2,MTH 1,203,08:15 - 09:45,CH
+11/01,2,MTH 1,204,08:15 - 09:45,AD
+11/01,2,MTH 1,205,08:15 - 09:45,LK
+11/01,2,MTH 2,202,10:15 - 11:20,KF
+11/01,2,MTH 2,202A,10:15 - 11:20,NT
+11/01,2,MTH 2,203,10:15 - 11:20,CH
+11/01,2,MTH 2,204,10:15 - 11:20,AD
+11/01,2,MTH 2,205,10:15 - 11:20,LK
+11/01,3,MTH 1,403,08:15 - 10:00,HS
+11/01,3,MTH 1,404,08:15 - 10:00,LL
+11/01,3,MTH 1,405,08:15 - 10:00,AW
+11/01,3,MTH 1,406,08:15 - 10:00,SH
+11/01,3,MTH 1,407,08:15 - 10:00,WC
+11/01,3,MTH 2,403,10:30 - 11:35,HS
+11/01,3,MTH 2,404,10:30 - 11:35,LL
+11/01,3,MTH 2,405,10:30 - 11:35,AW
+11/01,3,MTH 2,406,10:30 - 11:35,SH
+11/01,3,MTH 2,407,10:30 - 11:35,WC
+11/01,4,CSD,503,08:15 - 09:15,PM
+11/01,4,CSD,504,08:15 - 09:15,PS
+11/01,4,CSD,505,08:15 - 09:15,RL
+11/01,4,CSD,506,08:15 - 09:15,RT
+11/01,4,CSD,507,08:15 - 09:15,RW
+11/01,4,ENG 3,503,09:45 - 12:00,LS
+11/01,4,ENG 3,504,09:45 - 12:00,ML
+11/01,4,ENG 3,505,09:45 - 12:00,MA
+11/01,4,ENG 3,506,09:45 - 12:00,NW
+11/01,4,ENG 3,507,09:45 - 12:00,YF
+11/01,4,ENG 4,502,13:00 - 16:00,NC
+11/01,4,ENG 4,503,13:00 - 16:00,YH
+11/01,4,ENG 4,504,13:00 - 16:00,HC
+11/01,4,ENG 4,505,13:00 - 16:00,HA
+11/01,4,ENG 4,506,13:00 - 16:00,LH
+11/01,4,ENG 4,507,13:00 - 16:00,KP
+11/01,4,ENG 4 Prep room,513,13:00 - 16:00,MH
+11/01,4,ENG 4 Prep room,513,13:00 - 16:00,JC
+11/01,5,MTH 1,Hall,08:15 - 10:30,WM
+11/01,5,MTH 1,Hall,08:15 - 10:30,ZC
+11/01,5,MTH 1,Hall,08:15 - 10:30,PH
+11/01,5,MTH 1,Hall,08:15 - 10:30,AL
+11/01,5,MTH 2,Hall,11:00 - 12:15,DT
+11/01,5,MTH 2,Hall,11:00 - 12:15,WM
+11/01,5,MTH 2,Hall,11:00 - 12:15,ZC
+11/01,5,MTH 2,Hall,11:00 - 12:15,PH
+11/01,SEN STT,SEN STT,433,08:15-09:30,JH
+11/01,SEN S1,SEN S1,132,08:15-09:30,HH
+11/01,SEN S1,SEN S1,132,09:45-10:50,KC
+11/01,SEN S2,SEN S2,302,08:15-10:08,SW
+11/01,SEN S2,SEN S2,302,10:15-12:00,HH
+11/01,SEN S3,SEN S3,412,08:15-10:27,RC
+11/01,SEN S3,SEN S3,412,10:30-12:19,JH
+11/01,SEN S4,SEN S4,513,08:15-09:30,KC
+11/01,SEN S4,SEN S4,513,09:45-11:45,PW
+11/01,SEN S4,SEN S4,513,11:45-12:44,KC
+11/01,SEN S5,SEN S5,234,08:15-10:15,CN
+11/01,SEN S5,SEN S5,234,10:15-12:15,CS
+11/01,SEN S5,SEN S5,234,12:15-13:33,KH
+11/01,Patrol,Patrol,G/F,10:30-11:00,TS
+11/01,Patrol,Patrol,1/F,09:15-09:45,IL
+11/01,Patrol,Patrol,1/F,10:25-10:40,IL
+11/01,Patrol,Patrol,2/F,09:45-10:15,IL
+11/01,Patrol,Patrol,2/F,11:20-11:35,RC
+11/01,Patrol,Patrol,4/F,10:00-10:30,KT
+11/01,Patrol,Patrol,4/F,11:35-11:50,TS
+11/01,Patrol,Patrol,5/F,09:15-09:45,KT
+12/01,1,MTH 1,102,08:15 - 09:30,AD
+12/01,1,MTH 1,103,08:15 - 09:30,AL
+12/01,1,MTH 1,103A,08:15 - 09:30,GH
+12/01,1,MTH 1,104,08:15 - 09:30,JL
+12/01,1,MTH 1,105,08:15 - 09:30,JO
+12/01,1,MTH 2,102,10:00 - 10:45,AD
+12/01,1,MTH 2,103,10:00 - 10:45,OG
+12/01,1,MTH 2,103A,10:00 - 10:45,GH
+12/01,1,MTH 2,104,10:00 - 10:45,CS
+12/01,1,MTH 2,105,10:00 - 10:45,HT
+12/01,2,ICT,202,08:15 - 08:50,YF
+12/01,2,ICT,202A,08:15 - 08:50,TN
+12/01,2,ICT,203,08:15 - 08:50,LK
+12/01,2,ICT,204,08:15 - 08:50,MA
+12/01,2,ICT,205,08:15 - 08:50,NW
+12/01,2,CES,202,09:20 - 09:50,LK
+12/01,2,CES,202A,09:20 - 09:50,MA
+12/01,2,CES,203,09:20 - 09:50,NW
+12/01,2,CES,204,09:20 - 09:50,EA
+12/01,2,CES,205,09:20 - 09:50,TS
+12/01,3,BIO,403,08:15 - 09:15,PH
+12/01,3,BIO,404,08:15 - 09:15,PS
+12/01,3,BIO,405,08:15 - 09:15,LL
+12/01,3,BIO,406,08:15 - 09:15,WL
+12/01,3,BIO,407,08:15 - 09:15,WY
+12/01,3,ENG 3,403,09:45 - 10:45,PS
+12/01,3,ENG 3,404,09:45 - 10:45,WL
+12/01,3,ENG 3,405,09:45 - 10:45,WY
+12/01,3,ENG 3,406,09:45 - 10:45,YF
+12/01,3,ENG 3,407,09:45 - 10:45,TN
+12/01,4,CHM,531,08:15 - 09:45,KF
+12/01,5,CSD,604,08:15 - 09:45,ML
+12/01,5,CSD,605,08:15 - 09:45,MM
+12/01,5,CSD,606,08:15 - 09:45,NT
+12/01,5,CSD,607,08:15 - 09:45,PC
+12/01,5,ENG 3,604,10:15 - 12:30,PM
+12/01,5,ENG 3,605,10:15 - 12:30,RL
+12/01,5,ENG 3,606,10:15 - 12:30,RT
+12/01,5,ENG 3,607,10:15 - 12:30,RW
+12/01,SEN STT,SEN STT,507,08:15-10:18,JH
+12/01,SEN S1,SEN S1,132,08:15-09:49,KC
+12/01,SEN S1,SEN S1,132,10:00-11:16,TL
+12/01,SEN S2,SEN S2,302,08:15-08:59,HH
+12/01,SEN S2,SEN S2,302,09:20-10:07,SW
+12/01,SEN S3,SEN S3,412,08:15-09:30,TL
+12/01,SEN S3,SEN S3,412,09:45-11:12,HH
+12/01,SEN S4,SEN S4,433,08:15-10:18,WS
+12/01,SEN S5,SEN S5,234,08:15-10:15,TY
+12/01,SEN S5,SEN S5,234,10:15-12:15,BC
+12/01,SEN S5,SEN S5,234,12:15-13:32,TS
+12/01,Patrol,Patrol,1/F,09:30-10:00,RC
+12/01,Patrol,Patrol,1/F,10:45-11:00,KT
+12/01,Patrol,Patrol,2/F,08:50-09:20,RC
+12/01,Patrol,Patrol,2/F,09:50-10:05,KT
+12/01,Patrol,Patrol,4/F,09:15-09:45,KH
+12/01,Patrol,Patrol,4/F,10:45-11:00,IL
+12/01,Patrol,Patrol,6/F,09:45-10:15,IL
+13/01,1,CES,102,08:15 - 09:00,SH
+13/01,1,CES,103,08:15 - 09:00,WC
+13/01,1,CES,103A,08:15 - 09:00,BC
+13/01,1,CES,104,08:15 - 09:00,HS
+13/01,1,CES,105,08:15 - 09:00,KH
+13/01,1,CHT / NCH,102,09:30 - 10:30,SH
+13/01,1,CHT / NCH,103,09:30 - 10:30,WC
+13/01,1,CHT / NCH,103A,09:30 - 10:30,BC
+13/01,1,CHT / NCH,104,09:30 - 10:30,HS
+13/01,1,CHT / NCH,105,09:30 - 10:30,KH
+13/01,2,HST,202,08:15 - 09:15,PW
+13/01,2,HST,202A,08:15 - 09:15,HT
+13/01,2,HST,203,08:15 - 09:15,PH
+13/01,2,HST,204,08:15 - 09:15,LL
+13/01,2,HST,205,08:15 - 09:15,CH
+13/01,2,ENG 4 Prep room,207,09:45 - 12:45,CC
+13/01,2,ENG 4,202,09:45 - 12:45,LH
+13/01,2,ENG 4,202A,09:45 - 12:45,MH
+13/01,2,ENG 4,203,09:45 - 12:45,BF
+13/01,2,ENG 4,204,09:45 - 12:45,MK
+13/01,2,ENG 4,205,09:45 - 12:45,SZ
+13/01,3,CES,403,08:15 - 08:45,CC
+13/01,3,CES,404,08:15 - 08:45,LH
+13/01,3,CES,405,08:15 - 08:45,MH
+13/01,3,CES,406,08:15 - 08:45,MA
+13/01,3,CES,407,08:15 - 08:45,NW
+13/01,3,ICT,403,09:15 - 09:50,MA
+13/01,3,ICT,404,09:15 - 09:50,NW
+13/01,3,ICT,405,09:15 - 09:50,PC
+13/01,3,ICT,406,09:15 - 09:50,MM
+13/01,3,ICT,407,09:15 - 09:50,YF
+13/01,3,SPN 1,403,10:20 - 11:30,OG
+13/01,3,SPN 1,404,10:20 - 11:30,EA
+13/01,3,SPN 1,405,10:20 - 11:30,PW
+13/01,3,SPN 1,406,10:20 - 11:30,CH
+13/01,3,SPN 1,407,10:20 - 11:30,LK
+13/01,3,SPN 2,403,12:00 - 12:25,OG
+13/01,3,SPN 2,404,12:00 - 12:25,EA
+13/01,3,SPN 2,405,12:00 - 12:25,PW
+13/01,3,SPN 2,406,12:00 - 12:25,CH
+13/01,3,SPN 2,407,12:00 - 12:25,LK
+13/01,4,MTH 1,Hall,08:15 - 10:15,KT
+13/01,4,MTH 1,Hall,08:15 - 10:15,FT
+13/01,4,MTH 1,Hall,08:15 - 10:15,WM
+13/01,4,MTH 1,Hall,08:15 - 10:15,ZC
+13/01,4,MTH 1,Hall,08:15 - 10:15,LY
+13/01,4,MTH 2,Hall,10:45 - 11:50,JP
+13/01,4,MTH 2,Hall,10:45 - 11:50,FT
+13/01,4,MTH 2,Hall,10:45 - 11:50,PS
+13/01,4,MTH 2,Hall,10:45 - 11:50,IL
+13/01,4,MTH 2,Hall,10:45 - 11:50,LY
+13/01,5,BIO,531,08:15 - 10:45,TY
+13/01,SEN S1,SEN S1,132,08:15-09:12,KC
+13/01,SEN S1,SEN S1,132,09:30-10:57,SW
+13/01,SEN S2,SEN S2,302,08:15-09:30,TL
+13/01,SEN S3,SEN S3,412,08:15-08:53,IL
+13/01,SEN S3,SEN S3,412,09:15-10:07,JH
+13/01,SEN S3,SEN S3,412,10:20-12:20,KC
+13/01,SEN S3,SEN S3,412,12:20-13:07,KH
+13/01,SEN S4,SEN S4,433,08:15-10:15,HH
+13/01,SEN S4,SEN S4,433,10:15-12:15,TL
+13/01,SEN S4,SEN S4,433,12:15-12:52,RC
+13/01,SEN S5,SEN S5,234,08:15-10:15,IR
+13/01,SEN S5,SEN S5,234,10:15-11:43,CY
+13/01,Patrol,Patrol,G/F,10:15-10:45,RC
+13/01,Patrol,Patrol,1/F,09:00-09:30,TS
+13/01,Patrol,Patrol,1/F,10:30-10:45,TS
+13/01,Patrol,Patrol,2/F,09:15-09:30,RC
+13/01,Patrol,Patrol,4/F,08:45-09:15,EA
+13/01,Patrol,Patrol,4/F,09:50-10:05,TS
+14/01,1,HST,102,08:15 - 09:15,CH
+14/01,1,HST,103,08:15 - 09:15,PW
+14/01,1,HST,103A,08:15 - 09:15,LK
+14/01,1,HST,104,08:15 - 09:15,GH
+14/01,1,HST,105,08:15 - 09:15,LS
+14/01,1,ENG 4 Prep room,102,09:45 - 12:45,LU
+14/01,1,ENG 4,103,09:45 - 12:45,HC
+14/01,1,ENG 4,103A,09:45 - 12:45,SO
+14/01,1,ENG 4,104,09:45 - 12:45,YH
+14/01,1,ENG 4,105,09:45 - 12:45,BF
+14/01,1,ENG 4,106,09:45 - 12:45,SZ
+14/01,2,ISC,202,08:15 - 09:15,NT
+14/01,2,ISC,202A,08:15 - 09:15,WP
+14/01,2,ISC,203,08:15 - 09:15,CC
+14/01,2,ISC,204,08:15 - 09:15,JL
+14/01,2,ISC,205,08:15 - 09:15,KP
+14/01,2,SPN,202,09:45 - 10:30,OG
+14/01,2,SPN,202A,09:45 - 10:30,PM
+14/01,2,SPN,203,09:45 - 10:30,NC
+14/01,2,SPN,204,09:45 - 10:30,RT
+14/01,2,SPN,205,09:45 - 10:30,RW
+14/01,3,PHY,403,08:15 - 09:15,RL
+14/01,3,PHY,404,08:15 - 09:15,RT
+14/01,3,PHY,405,08:15 - 09:15,WL
+14/01,3,PHY,406,08:15 - 09:15,SH
+14/01,3,PHY,407,08:15 - 09:15,WC
+14/01,3,CHT / NCH,403,09:45 - 10:45,JO
+14/01,3,CHT / NCH,404,09:45 - 10:45,NT
+14/01,3,CHT / NCH,405,09:45 - 10:45,WY
+14/01,3,CHT / NCH,406,09:45 - 10:45,CC
+14/01,3,CHT / NCH,407,09:45 - 10:45,KP
+14/01,4,VSA,531,08:15 - 12:37,FT
+14/01,4,BBM,503,08:15 - 09:45,CN
+14/01,4,MM2,504,08:15 - 09:45,MA
+14/01,4,GEO,505,08:15 - 10:00,MC
+14/01,4,SPN 1,506,08:15 - 09:25,EA
+14/01,4,SPN 2,506,09:55 - 10:20,EA
+14/01,5,BBM,604,08:15 - 10:15,CY
+14/01,5,ICT,605,08:15 - 10:15,CS
+14/01,5,ECO 1,606,08:15 - 09:00,IR
+14/01,5,CHT,607,08:15 - 10:30,BC
+14/01,5,ECO 2,606,09:30 - 11:30,IR
+14/01,SEN STT,SEN STT,507,08:15-10:15,JH
+14/01,SEN STT,SEN STT,507,10:15-12:15,TS
+14/01,SEN STT,SEN STT,507,12:15-12:57,KC
+14/01,SEN S1,SEN S1,132,08:15-09:30,RC
+14/01,SEN S2,SEN S2,302,08:15-09:30,HH
+14/01,SEN S2,SEN S2,302,09:45-10:57,TL
+14/01,SEN S3,SEN S3,412,08:15-09:30,SW
+14/01,SEN S3,SEN S3,412,09:45-11:15,HH
+14/01,SEN S4,SEN S4,433,08:15-10:15,HT
+14/01,SEN S4,SEN S4,433,10:15-12:15,LY
+14/01,SEN S4,SEN S4,433,12:15-12:57,WS
+14/01,SEN S5,SEN S5,234,08:15-10:15,WS
+14/01,SEN S5,SEN S5,234,10:15-12:27,CN
+14/01,Patrol,Patrol,1/F,09:15-09:30,KH
+14/01,Patrol,Patrol,2/F,09:15-09:45,KT
+14/01,Patrol,Patrol,2/F,10:30-10:45,EA
+14/01,Patrol,Patrol,4/F,09:15-09:45,TS
+14/01,Patrol,Patrol,4/F,10:45-11:00,EA
+15/01,1,ICT,102,08:15 - 09:00,JC
+15/01,1,ICT,103,08:15 - 09:00,RL
+15/01,1,ICT,103A,08:15 - 09:00,LS
+15/01,1,ICT,104,08:15 - 09:00,LK
+15/01,1,ICT,105,08:15 - 09:00,NT
+15/01,2,CHT / NCH,202,08:15 - 09:15,MA
+15/01,2,CHT / NCH,202A,08:15 - 09:15,FT
+15/01,2,CHT / NCH,203,08:15 - 09:15,CY
+15/01,2,CHT / NCH,204,08:15 - 09:15,TY
+15/01,2,CHT / NCH,205,08:15 - 09:15,LY
+15/01,3,GEO,403,08:15 - 09:15,MC
+15/01,3,GEO,404,08:15 - 09:15,HT
+15/01,3,GEO,405,08:15 - 09:15,CN
+15/01,3,GEO,406,08:15 - 09:15,WS
+15/01,3,GEO,407,08:15 - 09:15,CH
+15/01,3,ENG 4,403,09:45 - 12:45,SO
+15/01,3,ENG 4,404,09:45 - 12:45,HA
+15/01,3,ENG 4,405,09:45 - 12:45,JC
+15/01,3,ENG 4,406,09:45 - 12:45,MK
+15/01,3,ENG 4,407,09:45 - 12:45,HC
+15/01,3,ENG 4 Prep room,412,09:45 - 12:45,BF
+15/01,4,BIO,531,08:15 - 09:45,PW
+15/01,5,CHM,132,08:15 - 10:45,IR
+15/01,SEN S1,SEN S1,506,08:15-09:12,KC
+15/01,SEN S2,SEN S2,302,08:15-09:30,JH
+15/01,SEN S3,SEN S3,412,08:15-09:30,TL
+15/01,SEN S4,SEN S4,507,08:15-10:18,KT
+15/01,SEN S5,SEN S5,234,08:15-10:15,CS
+15/01,SEN S5,SEN S5,234,10:15-11:43,JH
+15/01,Patrol,Patrol,1/F,09:00-09:15,KH
+15/01,Patrol,Patrol,1/F,10:45-11:00,KH
+15/01,Patrol,Patrol,2/F,09:15-09:30,KH
+15/01,Patrol,Patrol,4/F,09:15-09:30,TS`;
+
+    // State
+    let allRows = [];
+    let uniqueDates = [];
+    let uniqueTeachers = [];
+    let selectedDate = "";
+    let activeTeacher = "";
+
+    const WEEKDAYS_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+    const WEEKDAYS_FULL = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+    // Normalize dates from DD/MM, D/M/YYYY, or YYYY-MM-DD to canonical { key: "YYYY-MM-DD", label: "DD/MM", dowShort, fullTitle }
+    function parseDateInfo(raw) {
+      const s = String(raw || "").trim();
+      let y = 2027, m = 1, d = 1;
+      if (/^\d{4}-\d{1,2}-\d{1,2}$/.test(s)) {
+        const parts = s.split("-").map(Number);
+        y = parts[0]; m = parts[1]; d = parts[2];
+      } else if (/^\d{1,2}\/\d{1,2}\/\d{4}$/.test(s)) {
+        const parts = s.split("/").map(Number);
+        d = parts[0]; m = parts[1]; y = parts[2];
+      } else if (/^\d{1,2}\/\d{1,2}$/.test(s)) {
+        const parts = s.split("/").map(Number);
+        d = parts[0]; m = parts[1]; y = 2027;
+      } else {
+        return { key: s, label: s, dowShort: "", fullTitle: s };
+      }
+      const dt = new Date(y, m - 1, d);
+      const dd = String(d).padStart(2, "0");
+      const mm = String(m).padStart(2, "0");
+      const key = `${y}-${mm}-${dd}`;
+      const dowShort = WEEKDAYS_SHORT[dt.getDay()];
+      const dowFull = WEEKDAYS_FULL[dt.getDay()];
+      return {
+        key,
+        label: `${dd}/${mm}`,
+        dowShort,
+        fullTitle: `${dowFull}, ${d} ${MONTHS[m - 1]} ${y}`
+      };
+    }
+
+    function parseStartMinutes(timeStr) {
+      const match = String(timeStr || "").match(/(\d{1,2}):(\d{2})/);
+      if (!match) return 0;
+      return parseInt(match[1], 10) * 60 + parseInt(match[2], 10);
+    }
+
+    function formatTime(timeStr) {
+      const parts = String(timeStr || "").split("-").map(p => p.trim());
+      if (parts.length === 2) return `${parts[0]} – ${parts[1]}`;
+      return String(timeStr || "").trim();
+    }
+
+    function formatFormLabel(form) {
+      const f = String(form || "").trim();
+      if (/^[1-6]$/.test(f)) return `S${f}`;
+      return f;
+    }
+
+    function getCategory(form) {
+      const f = String(form || "").toUpperCase();
+      if (f.includes("SEN")) return "SEN";
+      if (f.includes("PATROL")) return "PATROL";
+      return "REGULAR";
+    }
+
+    // Standard RFC-4180 CSV parser (handles quoted fields and CRLF)
+    function parseCSVText(text) {
+      const rows = [];
+      let cur = "";
+      let row = [];
+      let inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        if (inQuotes) {
+          if (ch === '"') {
+            if (text[i + 1] === '"') {
+              cur += '"';
+              i++;
+            } else {
+              inQuotes = false;
+            }
+          } else {
+            cur += ch;
+          }
+        } else {
+          if (ch === '"') {
+            inQuotes = true;
+          } else if (ch === ",") {
+            row.push(cur);
+            cur = "";
+          } else if (ch === "\r" || ch === "\n") {
+            if (ch === "\r" && text[i + 1] === "\n") i++;
+            row.push(cur);
+            if (row.some(cell => cell.trim() !== "")) rows.push(row);
+            row = [];
+            cur = "";
+          } else {
+            cur += ch;
+          }
+        }
+      }
+      row.push(cur);
+      if (row.some(cell => cell.trim() !== "")) rows.push(row);
+      return rows;
+    }
+
+    function parseScheduleCSV(csvText) {
+      const matrix = parseCSVText(csvText);
+      if (matrix.length < 2) return [];
+      const headers = matrix[0].map(h => h.trim().toLowerCase());
+      const idxDate = headers.findIndex(h => h.includes("date"));
+      const idxForm = headers.findIndex(h => h.includes("form"));
+      const idxSubj = headers.findIndex(h => h.includes("subject"));
+      const idxVenue = headers.findIndex(h => h.includes("venue") || h.includes("room"));
+      const idxTime = headers.findIndex(h => h.includes("time"));
+      const idxInvig = headers.findIndex(h => h.includes("invig") || h.includes("teacher") || h.includes("staff"));
+
+      if (idxDate < 0 || idxSubj < 0 || idxTime < 0 || idxInvig < 0) {
+        throw new Error("CSV must have Date, Form, Subject, Venue, Time, and Invigilator columns.");
+      }
+
+      const parsed = [];
+      for (let i = 1; i < matrix.length; i++) {
+        const cols = matrix[i];
+        const rawDate = (cols[idxDate] || "").trim();
+        const invig = (cols[idxInvig] || "").trim().toUpperCase();
+        if (!rawDate) continue;
+        const dInfo = parseDateInfo(rawDate);
+        const form = idxForm >= 0 ? (cols[idxForm] || "").trim() : "";
+        const subject = (cols[idxSubj] || "").trim();
+        const venue = idxVenue >= 0 ? (cols[idxVenue] || "").trim() : "";
+        const time = formatTime(cols[idxTime] || "");
+        parsed.push({
+          dateKey: dInfo.key,
+          dateLabel: dInfo.label,
+          dowShort: dInfo.dowShort,
+          dateFull: dInfo.fullTitle,
+          form,
+          formLabel: formatFormLabel(form),
+          subject,
+          venue,
+          time,
+          startMin: parseStartMinutes(time),
+          invigilator: invig,
+          category: getCategory(form)
+        });
+      }
+      return parsed;
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function loadDataIntoApp(rows) {
+      allRows = rows;
+      const dateMap = new Map();
+      const teacherSet = new Set();
+
+      for (const r of allRows) {
+        if (!dateMap.has(r.dateKey)) {
+          dateMap.set(r.dateKey, {
+            key: r.dateKey,
+            label: r.dateLabel,
+            dowShort: r.dowShort,
+            fullTitle: r.dateFull
+          });
+        }
+        if (r.invigilator) teacherSet.add(r.invigilator);
+      }
+
+      uniqueDates = Array.from(dateMap.values()).sort((a, b) => a.key.localeCompare(b.key));
+      uniqueTeachers = Array.from(teacherSet).sort();
+
+      // Default to today if today is an exam day, otherwise first exam day
+      const now = new Date();
+      const todayKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+      const matchToday = uniqueDates.find(d => d.key === todayKey);
+      if (!selectedDate || !dateMap.has(selectedDate)) {
+        selectedDate = matchToday ? matchToday.key : (uniqueDates[0] ? uniqueDates[0].key : "");
+      }
+
+      renderDayTabs();
+      if (activeTeacher) {
+        renderTeacherDuties(activeTeacher);
+      } else {
+        renderDailySchedule();
+      }
+    }
+
+    function renderDayTabs() {
+      const container = document.getElementById("dayTabs");
+      container.innerHTML = uniqueDates.map(d => {
+        const isActive = d.key === selectedDate;
+        return `
+          <button
+            type="button"
+            class="day-tab${isActive ? " active" : ""}"
+            role="tab"
+            aria-selected="${isActive}"
+            data-date="${escapeHtml(d.key)}"
+          >
+            <span class="day-tab-date">${escapeHtml(d.label)}</span>
+            <span class="day-tab-dow">${escapeHtml(d.dowShort)}</span>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".day-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedDate = btn.getAttribute("data-date");
+          renderDayTabs();
+          renderDailySchedule();
+        });
+      });
+    }
+
+    // Group rows sharing identical (form, subject, venue, time) so Hall exams show all invigilators together
+    function groupSessions(rows) {
+      const map = new Map();
+      for (const r of rows) {
+        const key = `${r.form}|${r.subject}|${r.venue}|${r.time}`;
+        if (!map.has(key)) {
+          map.set(key, {
+            form: r.form,
+            formLabel: r.formLabel,
+            subject: r.subject,
+            venue: r.venue,
+            time: r.time,
+            startMin: r.startMin,
+            invigilators: []
+          });
+        }
+        if (r.invigilator && !map.get(key).invigilators.includes(r.invigilator)) {
+          map.get(key).invigilators.push(r.invigilator);
+        }
+      }
+      return Array.from(map.values());
+    }
+
+    function renderInvigChips(list) {
+      if (!list.length) return '<span style="color:var(--muted);">TBA</span>';
+      return `<div class="invig-list">${list.map(code =>
+        `<button type="button" class="invig-chip" data-teacher="${escapeHtml(code)}" title="View all duties for ${escapeHtml(code)}">${escapeHtml(code)}</button>`
+      ).join("")}</div>`;
+    }
+
+    function renderDailySection(title, sessions, category) {
+      if (!sessions.length) return "";
+      const isRegular = category === "REGULAR";
+      const isSen = category === "SEN";
+      const col1Header = isRegular ? "Form" : (isSen ? "Group" : "Floor");
+
+      const tableRows = sessions.map(s => {
+        if (category === "PATROL") {
+          return `
+            <tr>
+              <td class="col-room">${escapeHtml(s.venue || "—")}</td>
+              <td class="col-time">${escapeHtml(s.time)}</td>
+              <td>${renderInvigChips(s.invigilators)}</td>
+            </tr>
+          `;
+        }
+        if (isSen) {
+          return `
+            <tr>
+              <td class="col-subject">${escapeHtml(s.formLabel)}</td>
+              <td class="col-room">${escapeHtml(s.venue || "—")}</td>
+              <td class="col-time">${escapeHtml(s.time)}</td>
+              <td>${renderInvigChips(s.invigilators)}</td>
+            </tr>
+          `;
+        }
+        return `
+          <tr>
+            <td><span class="type-tag type-reg">${escapeHtml(s.formLabel)}</span></td>
+            <td class="col-subject">${escapeHtml(s.subject)}</td>
+            <td class="col-room">${escapeHtml(s.venue || "—")}</td>
+            <td class="col-time">${escapeHtml(s.time)}</td>
+            <td>${renderInvigChips(s.invigilators)}</td>
+          </tr>
+        `;
+      }).join("");
+
+      let theadHtml = "";
+      if (category === "PATROL") {
+        theadHtml = `<tr><th>Floor</th><th>Time</th><th>Patrol Teacher</th></tr>`;
+      } else if (isSen) {
+        theadHtml = `<tr><th>SEN Group</th><th>Room</th><th>Time</th><th>Invigilator</th></tr>`;
+      } else {
+        theadHtml = `<tr><th>Form</th><th>Subject</th><th>Room</th><th>Time</th><th>Invigilator(s)</th></tr>`;
+      }
+
+      const mobileCards = sessions.map(s => {
+        const tagClass = isRegular ? "type-reg" : (isSen ? "type-sen" : "type-patrol");
+        const tagText = isRegular ? s.formLabel : (isSen ? s.formLabel : "Patrol");
+        const mainText = category === "PATROL" ? `Floor ${s.venue || "—"}` : s.subject;
+        const roomHtml = category === "PATROL" ? "" : `<div class="duty-card-meta">Room: <strong>${escapeHtml(s.venue || "TBA")}</strong></div>`;
+        return `
+          <div class="duty-card">
+            <div class="duty-card-top">
+              <span class="type-tag ${tagClass}">${escapeHtml(tagText)}</span>
+              <span class="duty-card-time">${escapeHtml(s.time)}</span>
+            </div>
+            <div class="duty-card-main">${escapeHtml(mainText)}</div>
+            ${roomHtml}
+            ${renderInvigChips(s.invigilators)}
+          </div>
+        `;
+      }).join("");
+
+      return `
+        <div class="section-block">
+          <h3 class="section-title">${escapeHtml(title)}</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>${theadHtml}</thead>
+              <tbody>${tableRows}</tbody>
+            </table>
+          </div>
+          <div class="mobile-cards">${mobileCards}</div>
+        </div>
+      `;
+    }
+
+    function renderDailySchedule() {
+      const dateObj = uniqueDates.find(d => d.key === selectedDate);
+      const titleEl = document.getElementById("selectedDayTitle");
+      const contentEl = document.getElementById("dailyScheduleContent");
+
+      if (!dateObj) {
+        titleEl.textContent = "Exam Schedule";
+        contentEl.innerHTML = `<div class="empty-state"><h3>No exam data loaded</h3><p>Check your Google Sheet connection or reload the page.</p></div>`;
+        return;
+      }
+
+      titleEl.textContent = dateObj.fullTitle;
+      const dayRows = allRows.filter(r => r.dateKey === selectedDate);
+
+      const regularSessions = groupSessions(dayRows.filter(r => r.category === "REGULAR"))
+        .sort((a, b) => a.formLabel.localeCompare(b.formLabel) || a.startMin - b.startMin || a.venue.localeCompare(b.venue));
+
+      const senSessions = groupSessions(dayRows.filter(r => r.category === "SEN"))
+        .sort((a, b) => a.formLabel.localeCompare(b.formLabel) || a.startMin - b.startMin);
+
+      const patrolSessions = groupSessions(dayRows.filter(r => r.category === "PATROL"))
+        .sort((a, b) => a.startMin - b.startMin || a.venue.localeCompare(b.venue));
+
+      const html =
+        renderDailySection("Regular Exams", regularSessions, "REGULAR") +
+        renderDailySection("SEN Exam Rooms", senSessions, "SEN") +
+        renderDailySection("Floor Patrol", patrolSessions, "PATROL");
+
+      contentEl.innerHTML = html || `<div class="empty-state"><h3>No exams scheduled</h3><p>There are no duties listed for this day.</p></div>`;
+
+      // Bind clicks on invigilator chips to open that teacher's full duty list
+      contentEl.querySelectorAll(".invig-chip").forEach(chip => {
+        chip.addEventListener("click", () => {
+          const code = chip.getAttribute("data-teacher");
+          selectTeacher(code);
+        });
+      });
+    }
+
+    function selectTeacher(code) {
+      const cleaned = String(code || "").trim().toUpperCase();
+      if (!cleaned) {
+        clearTeacherView();
+        return;
+      }
+      activeTeacher = cleaned;
+      document.getElementById("teacherSearchInput").value = cleaned;
+      document.getElementById("initialsSuggestions").classList.add("hidden");
+      document.getElementById("clearSearchBtn").classList.remove("hidden");
+      document.getElementById("dailyView").classList.add("hidden");
+      document.getElementById("teacherView").classList.remove("hidden");
+      renderTeacherDuties(cleaned);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function clearTeacherView() {
+      activeTeacher = "";
+      document.getElementById("teacherSearchInput").value = "";
+      document.getElementById("initialsSuggestions").classList.add("hidden");
+      document.getElementById("clearSearchBtn").classList.add("hidden");
+      document.getElementById("teacherView").classList.add("hidden");
+      document.getElementById("dailyView").classList.remove("hidden");
+      renderDailySchedule();
+    }
+
+    function renderTeacherDuties(code) {
+      const titleEl = document.getElementById("teacherViewTitle");
+      const contentEl = document.getElementById("teacherDutyContent");
+      titleEl.textContent = `Invigilation Duties for ${code}`;
+
+      const duties = allRows
+        .filter(r => r.invigilator === code)
+        .sort((a, b) => a.dateKey.localeCompare(b.dateKey) || a.startMin - b.startMin);
+
+      if (!duties.length) {
+        contentEl.innerHTML = `
+          <div class="empty-state">
+            <h3>No duties found for "${escapeHtml(code)}"</h3>
+            <p>Please check your initials, or you have no invigilation duties assigned for Term 1.</p>
+          </div>
+        `;
+        return;
+      }
+
+      const tableRows = duties.map(d => {
+        const tagClass = d.category === "REGULAR" ? "type-reg" : (d.category === "SEN" ? "type-sen" : "type-patrol");
+        const roomLabel = d.category === "PATROL" ? `Floor ${d.venue || "—"}` : (d.venue || "TBA");
+        const subjectLabel = d.category === "PATROL" ? "Floor Patrol" : d.subject;
+        return `
+          <tr>
+            <td class="col-time">${escapeHtml(d.dateLabel)} (${escapeHtml(d.dowShort)})</td>
+            <td class="col-time">${escapeHtml(d.time)}</td>
+            <td class="col-room">${escapeHtml(roomLabel)}</td>
+            <td class="col-subject">${escapeHtml(subjectLabel)}</td>
+            <td><span class="type-tag ${tagClass}">${escapeHtml(d.formLabel)}</span></td>
+          </tr>
+        `;
+      }).join("");
+
+      const mobileCards = duties.map(d => {
+        const tagClass = d.category === "REGULAR" ? "type-reg" : (d.category === "SEN" ? "type-sen" : "type-patrol");
+        const roomLabel = d.category === "PATROL" ? `Floor ${d.venue || "—"}` : `Room ${d.venue || "TBA"}`;
+        const subjectLabel = d.category === "PATROL" ? "Floor Patrol" : d.subject;
+        return `
+          <div class="duty-card">
+            <div class="duty-card-top">
+              <span class="duty-card-time">${escapeHtml(d.dateLabel)} (${escapeHtml(d.dowShort)}) &middot; ${escapeHtml(d.time)}</span>
+              <span class="type-tag ${tagClass}">${escapeHtml(d.formLabel)}</span>
+            </div>
+            <div class="duty-card-main">${escapeHtml(subjectLabel)}</div>
+            <div class="duty-card-meta">Location: <strong>${escapeHtml(roomLabel)}</strong></div>
+          </div>
+        `;
+      }).join("");
+
+      contentEl.innerHTML = `
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Room / Floor</th>
+                <th>Subject / Duty</th>
+                <th>Form / Type</th>
+              </tr>
+            </thead>
+            <tbody>${tableRows}</tbody>
+          </table>
+        </div>
+        <div class="mobile-cards">${mobileCards}</div>
+      `;
+    }
+
+    // Live suggestions while typing initials
+    function updateSuggestions(rawVal) {
+      const val = rawVal.trim().toUpperCase();
+      const box = document.getElementById("initialsSuggestions");
+      if (!val || val.length > 3) {
+        box.classList.add("hidden");
+        box.innerHTML = "";
+        return;
+      }
+      const matches = uniqueTeachers.filter(t => t.startsWith(val)).slice(0, 12);
+      if (!matches.length) {
+        box.classList.add("hidden");
+        box.innerHTML = "";
+        return;
+      }
+      box.innerHTML = matches.map(t =>
+        `<button type="button" class="suggestion-btn" data-teacher="${escapeHtml(t)}">${escapeHtml(t)}</button>`
+      ).join("");
+      box.classList.remove("hidden");
+      box.querySelectorAll(".suggestion-btn").forEach(btn => {
+        btn.addEventListener("click", () => selectTeacher(btn.getAttribute("data-teacher")));
+      });
+    }
+
+    // Banner helper
+    function showBanner(message, type) {
+      const el = document.getElementById("syncBanner");
+      if (!message) {
+        el.classList.add("hidden");
+        el.textContent = "";
+        return;
+      }
+      el.className = `status-banner ${type === "error" ? "status-error" : "status-info"}`;
+      el.textContent = message;
+    }
+
+    // Google Sheet live CSV fetch
+    async function fetchGoogleSheetCSV(url) {
+      const resp = await fetch(url, { cache: "no-store" });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const text = await resp.text();
+      const parsed = parseScheduleCSV(text);
+      if (!parsed.length) throw new Error("No valid schedule rows found in the Google Sheet.");
+      return parsed;
+    }
+
+    // Storage helpers (best-effort)
+    function getSavedSheetUrl() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("sheet")) return params.get("sheet").trim();
+      try {
+        const saved = localStorage.getItem("exam_master_sheet_csv_url");
+        if (saved) return saved.trim();
+      } catch (e) {}
+      return GOOGLE_SHEET_CSV_URL.trim();
+    }
+
+    function saveSheetUrl(url) {
+      try {
+        if (url) localStorage.setItem("exam_master_sheet_csv_url", url);
+        else localStorage.removeItem("exam_master_sheet_csv_url");
+      } catch (e) {}
+    }
+
+    // Wire up UI events
+    const searchInput = document.getElementById("teacherSearchInput");
+    document.getElementById("searchBtn").addEventListener("click", () => {
+      selectTeacher(searchInput.value);
+    });
+    searchInput.addEventListener("keydown", e => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        selectTeacher(searchInput.value);
+      }
+    });
+    searchInput.addEventListener("input", () => {
+      updateSuggestions(searchInput.value);
+    });
+    document.getElementById("clearSearchBtn").addEventListener("click", clearTeacherView);
+    document.getElementById("backToDailyBtn").addEventListener("click", clearTeacherView);
+
+    // Modal wiring
+    const modalBackdrop = document.getElementById("sheetModalBackdrop");
+    const sheetUrlInput = document.getElementById("sheetUrlInput");
+    const sheetModalMsg = document.getElementById("sheetModalMsg");
+
+    document.getElementById("openSheetModalBtn").addEventListener("click", () => {
+      sheetUrlInput.value = getSavedSheetUrl();
+      sheetModalMsg.textContent = "";
+      modalBackdrop.classList.add("open");
+    });
+
+    function closeModal() {
+      modalBackdrop.classList.remove("open");
+    }
+
+    document.getElementById("closeSheetModalBtn").addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", e => {
+      if (e.target === modalBackdrop) closeModal();
+    });
+
+    document.getElementById("resetBuiltinBtn").addEventListener("click", () => {
+      saveSheetUrl("");
+      sheetUrlInput.value = "";
+      loadDataIntoApp(parseScheduleCSV(BUILTIN_CSV));
+      showBanner("", "info");
+      closeModal();
+    });
+
+    document.getElementById("loadSheetBtn").addEventListener("click", async () => {
+      const url = sheetUrlInput.value.trim();
+      if (!url) {
+        sheetModalMsg.textContent = "Please paste a published Google Sheet CSV URL first.";
+        sheetModalMsg.style.color = "var(--danger)";
+        return;
+      }
+      sheetModalMsg.textContent = "Loading schedule from Google Sheets...";
+      sheetModalMsg.style.color = "var(--muted)";
+      try {
+        const rows = await fetchGoogleSheetCSV(url);
+        saveSheetUrl(url);
+        loadDataIntoApp(rows);
+        showBanner("Connected to live Google Sheet Master Sheet.", "info");
+        closeModal();
+      } catch (err) {
+        sheetModalMsg.textContent = `Could not load Google Sheet (${err.message}). Make sure it is published as CSV.`;
+        sheetModalMsg.style.color = "var(--danger)";
+      }
+    });
+
+    // Initialize app: load built-in 481-row Master Sheet immediately, then sync Google Sheet if configured
+    (async function init() {
+      loadDataIntoApp(parseScheduleCSV(BUILTIN_CSV));
+      const sheetUrl = getSavedSheetUrl();
+      if (sheetUrl) {
+        try {
+          const rows = await fetchGoogleSheetCSV(sheetUrl);
+          loadDataIntoApp(rows);
+          showBanner("Showing live data from Google Sheet.", "info");
+        } catch (err) {
+          showBanner("Could not reach the Google Sheet right now — showing the saved Term 1 Master Sheet.", "error");
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
