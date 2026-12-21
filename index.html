@@ -775,7 +775,7 @@
     // Make sure the Google Sheet is shared as "Anyone with the link can view"
     // or published to the web as CSV so GitHub Pages can fetch live updates.
     // =========================================================================
-    const GOOGLE_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/10Xh7V2PTlfS1UsKwyKcbzaqaLXditv5gzPu05JnpBxc/gviz/tq?tqx=out:csv&gid=277433262";
+    const GOOGLE_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQIcqEwxBbf9p9azFAh_hMQDI4N6ZyDnPXiu2k54rKzTWHibE5uA4ZMwhqWFTidS28FDD8dS_qTizec/pub?gid=277433262&single=true&output=csv";
 
     // Built-in finalized 7-column, 481-row 2026-27 Term 1 Master Invigilation Sheet
     const BUILTIN_CSV = `Date,Form,Subject,Setter,Venue,Time,Invigilator
@@ -1836,11 +1836,21 @@
       el.textContent = message;
     }
 
-    // Google Sheet live CSV fetch
+    // Google Sheet live CSV fetch (simple GET without custom headers to avoid CORS preflight on Google redirects)
     async function fetchGoogleSheetCSV(url) {
-      const resp = await fetch(url, { cache: "no-store" });
+      const sep = url.includes("?") ? "&" : "?";
+      const bustUrl = `${url}${sep}_t=${Date.now()}`;
+      let resp;
+      try {
+        resp = await fetch(bustUrl);
+      } catch (e) {
+        resp = await fetch(url);
+      }
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       const text = await resp.text();
+      if (text.trim().startsWith("<!DOCTYPE") || text.trim().startsWith("<html")) {
+        throw new Error("Google Sheet returned an HTML page instead of CSV. Make sure it is Published to the web as CSV.");
+      }
       const parsed = parseScheduleCSV(text);
       if (!parsed.length) throw new Error("No valid schedule rows found in the Google Sheet.");
       return parsed;
@@ -1852,7 +1862,7 @@
       if (params.get("sheet")) return params.get("sheet").trim();
       try {
         const saved = localStorage.getItem("exam_master_sheet_csv_url");
-        if (saved) return saved.trim();
+        if (saved && !saved.includes("/gviz/tq")) return saved.trim();
       } catch (e) {}
       return GOOGLE_SHEET_CSV_URL.trim();
     }
